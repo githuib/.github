@@ -1,0 +1,13 @@
+{
+    "name": "Workflow: Python uv - new release",
+    "description": "Workflow template: Python uv - new release",
+    "iconName": "octicon rocket",
+    "categories": [
+        "deployment",
+        "Python",
+        "Pip"
+    ],
+    "filePatterns": [
+        "^uv.lock$"
+    ]
+}
